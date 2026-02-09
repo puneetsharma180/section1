@@ -13,18 +13,22 @@
         .card{
             border:2px solid red;
             width:50%;
-           
          border-radius: 10px;
             padding:30px;
             box-shadow: 2px 2px 5px 0 black;
             box-sizing: border-box;
+            background-color: white;
+          
         }
         body{
             display: flex;
             justify-content: center;
             align-items: center;
             height:100vh;
-    
+           /* background-color: gray;*/
+           /*background-image: url'https://www.mamp.one/wp-content/uploads/2024/09/image-resources2.jpg);*/
+          /* background-image: linear-gradient( 0deg,#ffc1c1,#c3c3ff);*/
+          background-image: linear-gradient(30deg,#551c1c,#5353c52d),url('https://www.mamp.one/wp-content/uploads/2024/09/image-resources2.jpg');
 
         }
         .text-input{
@@ -33,14 +37,43 @@
          padding:5px;
          box-sizing: border-box;
          margin-bottom: 30px;
-         border-radius: 10px;
+         border-radius: 5px;
+         border:1px solid black;
+         
 
+        }
+        .btn-submit{
+            width:100%;
+            padding:10px;
+            background-color: blue;
+            color:white;
+            border: none;
+            border-radius: 5px;
+        }
+        .form-title{
+            font-size: 30px;
+            text-align: center;
+            
+            
         }
         .form-title{
          font-size:30px;
          text-align: center;
         }
+        .link{
+
+            display: block;
+            text-decoration: none;
+            color: blueviolet;
+        }
        
+        .forget-link{
+            margin-bottom: 20px;
+        }
+        .signup-link{
+            margin: 20px 0;
+            text-align: center;
+        }
     </style>
 </head>
 <body>
@@ -54,7 +87,13 @@
          <label for="">Passward</label>
         <input type="Passward" class="text-input">
  <br>
+ 
+        
+        <a href="#" class="link forget-link">Forget Password</a>
+        <br>
         <button class="btn-submit">Submit</button>
+        <br>
+        <a href="#" class="link signup-link">Not Registered Yet? Signup Now</a>
 
 
 

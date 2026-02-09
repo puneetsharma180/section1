@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+<link href="https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+     
+    <style>
+         *{
+            font-family: roboto;
+        }
+        .card{
+            border:2px solid red;
+            width:50%;
+         border-radius: 10px;
+            padding:30px;
+            box-shadow: 2px 2px 5px 0 black;
+            box-sizing: border-box;
+            background-color: white;
+            background-color: aqua;
+            
+          
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height:100vh;
+           /* background-color: gray;*/
+           /*background-image: url'https://www.mamp.one/wp-content/uploads/2024/09/image-resources2.jpg);*/
+          /* background-image: linear-gradient( 0deg,#ffc1c1,#c3c3ff);*/
+          background-image: linear-gradient(30deg,#551c1c,#5353c52d),url(https://gratisography.com/wp-content/uploads/2025/01/gratisography-dog-vacation-800x525.jpg)
+        }
+        .text-input{
+         display: block;
+         width:100%;
+         padding:5px;
+         box-sizing: border-box;
+         margin-bottom: 30px;
+         border-radius: 5px;
+         border:1px solid black;
+         
+
+        }
+        .btn-submit{
+            width:100%;
+            padding:10px;
+            background-color: yellow;
+            color:black;
+            border: none;
+            border-radius: 5px;
+        }
+        .form-title{
+            font-size: 30px;
+            text-align: center;
+            color: red;
+            
+            
+        }
+        .form-title{
+         font-size:30px;
+         text-align: center;
+        }
+        .link{
+
+            display: block;
+            text-decoration: none;
+            color: blueviolet;
+        }
+       
+        .forget-link{
+            margin-bottom: 20px;
+        }
+        .signup-link{
+            margin: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+     <h3 class="form-title">SignupPage</h3>
+    <form>
+        <label for="">Email Address</label>
+        <input type="Email" class="text-input">
+
+
+         <label for=""> Create Passward</label>
+        <input type="Passward" class="text-input">
+ <br>
+  <label for=""> Conform Passward</label>
+        <input type="Passward" class="text-input">
+ 
+        
+        <a href="#" class="link forget-link">Forget Password</a>
+        <br>
+        <button class="btn-submit">Signup</button>
+        <br>
+        <a href="#" class="link signup-link">Not Registered Yet? Signup Now</a>
+
+
+
+    </form>
+    </div>
+</body>
+</html>
